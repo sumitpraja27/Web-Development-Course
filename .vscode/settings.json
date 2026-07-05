@@ -2,5 +2,6 @@
     "cSpell.words": [
         "contentbox"
     ],
-    "liveServer.settings.port": 5501
+    "liveServer.settings.port": 5501,
+    "search.searchView.keywordSuggestions": false
 }
