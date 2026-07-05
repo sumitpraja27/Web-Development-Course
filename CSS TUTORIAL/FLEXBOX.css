@@ -1,0 +1,46 @@
+body{
+    text-align: center;
+
+}
+
+div{
+    height:100px;
+    width: 300px;
+    display:inline-block;
+    border: 2px solid black;
+}
+
+#container{
+    height: 700px;
+    width:300px;
+    display:flex;
+    flex-direction:row;
+    /* these are four types - (row, row-reverse, column, column-reverse) */
+    justify-content: center;
+    align-content: flex-start;
+}
+
+#box1{
+    background-color: blanchedalmond;
+    flex-grow: 1;
+}
+
+#box2{
+    background-color: aqua;
+    height:200px;
+    flex-grow: 1;
+}
+
+#box3{
+    background-color: blueviolet;
+    height: 75px;
+}
+
+#box4{
+    background-color: coral;
+}
+
+#box5{
+    background-color: rgb(57, 50, 41);
+}
+

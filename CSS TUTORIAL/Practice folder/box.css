@@ -1,0 +1,33 @@
+#navbar{
+    background-color:#0f1111;
+    height: 60px;
+}
+#logo{
+    color:#f08804;
+    font-size: 25px;
+    text-decoration:none;
+}
+a{
+    margin-right:200px;
+}
+#info{
+    text-decoration:none;
+}
+button{
+    color:#f08804;
+}
+
+.contentbox {
+    width:100px;
+    height:100px;
+    border: 2px solid black;
+    display: inline-block;
+}
+footer{
+background-color: #0f1111;
+color:aliceblue;
+text-align: center;
+}
+#content{
+    height: 500px;
+}

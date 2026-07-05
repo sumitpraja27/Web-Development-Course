@@ -1,0 +1,52 @@
+/* COLOR property is used to set the foreground color */
+h2{
+     color:rgb(203, 87, 87);
+}
+p{
+    color:blue;
+}
+button{
+    color:darkgreen;
+}
+/* background color is used to color the background */
+body{
+    background-color:bisque;
+}
+/* There are 2 types of color systems -> 1)RGB and 2) hexadecimal or HEX (#ff0000); (#00ff00)*/
+/* "*" is used to color the whole texts */
+/* "" */
+p1{
+    color:brown;
+}
+p1{
+    text-align: right;
+}
+p{
+    text-align: center;
+    text-decoration: underline;
+    /* we can text-decorate through (underline,overline,line through and many more */
+}
+#h1{
+    font-weight: normal;
+}
+#h2{
+    font-weight: bold;
+}
+#h3{
+    font-weight: lighter;
+}
+/* This is called FONT WEIGHT and its range is: font-weight: (100-900) */
+#h4{
+    font-weight: 900;
+}
+/* Font size is used to set the size of the text or pixel value */
+#h5{
+    font-size: 20px;
+}
+/* LINE HEIGHT is the height of a single line  */
+#one{
+    line-height: 30px;
+}
+#two{
+    text-transform: uppercase;
+}

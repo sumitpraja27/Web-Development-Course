@@ -1,0 +1,32 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color:aqua;
+    border: 2px solid black ;
+    display: inline-flex;
+    
+}
+#box1{
+    position: static;  /* default property */
+
+}
+#box2{
+    position: relative;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+
+}
+#box3{ 
+    position: sticky;
+    top:20px;
+}
+#box4{
+    position: fixed;
+    right:10px;
+    
+
+}
+/* )z-index is used to stack the level of elements.  or it is used as a z-axis in a graph.*/
+
+/* z-index is not work in static position. */

@@ -1,0 +1,13 @@
+h2{
+    text-align: center;
+    text-transform: capitalize;
+}
+p{
+    text-decoration: underline;
+}
+*{
+    font-family: 'Times New Roman', Times, serif;
+} 
+body{
+    background-color: rgb(192, 154, 127);
+}

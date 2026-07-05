@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section>
+
+    </section>
+    <main>
+        <ul>
+            <!--  This ia an UNORDERED list with bullet points -->
+            <li>Apple</li>
+            <ul>
+            <li> color: RED</li>
+            <li> Season: Winters</li>
+            </ul>
+            
+            <li>Mango</li>
+            <li>Banana</li>
+        </ul>
+        <ol>
+            <!-- This ia an ORDERED list with NUMBERS -->
+            <li>Apple</li>
+            <ol><li> Color: RED </li>
+            <li> season: Winters</li>    
+            </ol>
+        </ol>
+            <table>
+                <caption>Student Data</caption>
+                <!-- This is used for the row and column arrangement -->
+            <!-- <tr> TAG is used to display the table row -->
+            <!-- <td> TAG is used to display the table data -->
+            <!-- <th> TAG is used to display the Table header -->
+                <tr>
+                    <th> NAME </th>
+                    <th> ROLL NO:</th>
+                </tr>
+                <tr>
+                    <td> Sumit</td>
+                    <td> 0901AI231069</td>
+                </tr>
+                <tr>
+                    <td> Devendra</td>
+                    <td> 0901AI231025</td>
+                </tr><tr>
+                    <td> Piyush</td>
+                    <td> 0901AI231044</td>
+                </tr>
+            </table>
+
+    </main>
+    <h3> Registration Form</h3>
+    <!-- FORMS TAG is used to collect the data or for example login and signup -->
+    <form action ="/action.php">
+        <input type ="text" placeholder="Enter your name">
+        <br>
+        <input type ="password" placeholder="Enter the password">
+        <br>
+        <label for ="101">
+            <input type="radio" value="class XI" name="class" id="101">class XI
+        </label>
+        <br><br>
+        <label for="102">
+            <input type="radio" value="class XII" name="class" id="102">class XII
+        </label>
+        <br>
+        <h4> Choose your subjects</h4>
+        <label for="math">
+            <input type="checkbox" value="class XII" name="class" id="102"> math
+        </label>
+        <br>
+        <label for="physics">
+            <input type="checkbox" value="physics" name="subject" id="103"> physics
+        </label>
+        <br>
+        <label for="che">
+            <input type="checkbox" value="che" name="subject" id="104"> che
+        </label>
+        <br>
+        <label for="bio">
+            <input type="checkbox" value="class bio" name="subject" id="105"> bio
+        </label>
+        <br> 
+        <select name="city">
+            <!-- select TAG is used when we have to select from two or more option or from the list -->
+            <option value="Gwalior">Gwalior</option> 
+            <option value="Delhi">Delhi</option> 
+            <option value="Indore">Indore</option> 
+            <option value="Shivpuri">Shivpuri</option> 
+
+
+
+        </select>
+        <textarea name="feedback" id="101" placeholder="please give your feedback">Feedback </textarea>
+        <!-- To use the youtube player or upload the video in our webpage so for this we have to use the IFRAME TAG -->
+        <video src="/Myvedio"> Myvedio</video>
+        <footer>
+
+        </footer>
+</body>
+</html>

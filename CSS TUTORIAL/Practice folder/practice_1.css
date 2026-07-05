@@ -1,0 +1,9 @@
+#box{
+    background-color:blueviolet;
+    color:white
+}
+.heading {
+    color:coral;
+}
+/* we can also use another method for this 
+h1, h2, h3{ color: red;} */

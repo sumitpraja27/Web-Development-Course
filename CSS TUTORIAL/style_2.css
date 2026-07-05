@@ -1,0 +1,36 @@
+div{
+    height:100px;
+    background-color: cornflowerblue;
+    width: 100px;
+
+    /* In CONTENT we can adjust the height and width of the content and can be visible by adding the background color */
+
+
+/* we can use the BORDER property by border:width, style. color and many more  */
+border-width:10px;
+border-style:groove;
+border-color: brown;
+}
+h2{
+    height: 50px;
+    width:120px;
+    background-color: aqua;
+    border-style:dashed;
+    text-align: center;
+
+/* we can use the border short hand for width,style,color in one single line. */
+border: 3px dashed black;
+}
+/* border RADIUS is used to round the corners of elements  */
+div{
+    border-radius:15px;
+    padding-left: 25px;
+    
+/* PADDING is the distance between the content and border */
+padding: 1px 2px 3px 4px;
+
+/* MARGIN is the distance between the borders of two contents. */
+margin-top: 30px;
+} 
+
+/* alpha channel is used for the color effects.(RGBA) */
